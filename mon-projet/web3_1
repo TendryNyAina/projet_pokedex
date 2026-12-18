@@ -1,0 +1,20 @@
+
+C'est quoi props ? 
+=> ce sont des valeurs ou fonctions qu'un composant parent transmet à un composant enfant,
+un peu comme les arguments d'une fonction.
+
+C'est quoi un composant ?
+=> c'est un fonction JavaScript qui retourne un JSX.
+
+NB:
+  -Quand une valeur transmise en props change dans le composant parent, le composant enfant reçoit la nouvelle valeur et se met à jour.
+  -Dans Next.js (depuis l'App Router), un Server Component est un composant React qui s'exécute uniquement sur le serveur, et non dans le navigateur de l'utilisateur. Par défaut, tous les composants créés dans Next.js sont des Server Components.
+  -Un composant client ne peut pas avoir comme enfant un composant serveur. Mais l'inverse est possible
+
+
+QUESTION:
+Quel est la différence entre composant service et composant client ?
+Quels sont les étapes pour afficher les listes de composants ? 
+C'est quoi un slug ?
+C'est quoi un App Router ?
+=> 
